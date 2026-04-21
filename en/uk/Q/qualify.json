@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈkwɒlɪfaɪ"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "кваліфікувати",
+      "samples": ["She qualified for the finals. (Вона кваліфікувалася до фіналу)"]
+    },
+    {
+      "note": "",
+      "translation": "відповідати вимогам",
+      "samples": ["This experience qualifies him for the position. (Цей досвід відповідає вимогам посади.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480498
+}

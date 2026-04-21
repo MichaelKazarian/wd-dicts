@@ -1,0 +1,22 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈmʌni"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [{
+    "note": "",
+    "translation": "гроші",
+    "samples": ["She doesn't have enough money for the trip. (У неї недостатньо грошей на поїздку.)"]
+  }],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480477
+}

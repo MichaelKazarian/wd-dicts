@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈaɪtəm"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "предмет",
+      "samples": ["Each item on the list needs to be checked. (Кожен предмет у списку потрібно перевірити.)"]
+    },
+    {
+      "note": "",
+      "translation": "товар",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480458
+}

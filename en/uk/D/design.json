@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "dɪˈzaɪn"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "дизайн",
+      "samples": ["The building has a modern design. (Будівля має сучасний дизайн)"]
+    },
+    {
+      "note": "",
+      "translation": "проект",
+      "samples": ["He worked on the design of the new car. (Він працював над проектом нового автомобіля.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480403
+}

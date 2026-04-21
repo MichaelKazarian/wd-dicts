@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈvæljuː"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "цінність",
+      "samples": ["This painting has great artistic value. (Ця картина має велику художню цінність)"]
+    },
+    {
+      "note": "",
+      "translation": "вартість",
+      "samples": ["What's the value of this item? (Яка вартість цього предмета?)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480531
+}

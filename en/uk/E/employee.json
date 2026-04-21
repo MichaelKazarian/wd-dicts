@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ɪmˈplɔɪ.iː"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "працівник",
+      "samples": ["The employee arrived on time. (Працівник прибув вчасно.)"]
+    },
+    {
+      "note": "",
+      "translation": "найманий працівник",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480414
+}

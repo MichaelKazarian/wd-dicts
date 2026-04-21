@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "əˈplaɪ"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "подавати заявку",
+      "samples": ["Apply for the position online. (Подайте заявку на посаду онлайн)"]
+    },
+    {
+      "note": "",
+      "translation": "застосовувати",
+      "samples": ["Apply the cream twice a day. (Нанесіть крем двічі на день.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480343
+}

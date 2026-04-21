@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈmʌltɪplaɪ"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "множити",
+      "samples": ["Can you multiply 7 by 8? (Чи можеш ти помножити 7 на 8)"]
+    },
+    {
+      "note": "",
+      "translation": "розмножувати",
+      "samples": ["Bacteria multiply quickly in warm conditions. (Бактерії швидко розмножуються в теплих умовах.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480478
+}

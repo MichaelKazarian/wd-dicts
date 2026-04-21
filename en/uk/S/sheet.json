@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ʃiːt"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "аркуш",
+      "samples": ["Please bring me an extra sheet for the bed. (Будь ласка, принеси мені ще одне простирадло для ліжка)"]
+    },
+    {
+      "note": "",
+      "translation": "простирадло",
+      "samples": ["He handed out sheets of paper. (Він роздав аркуші паперу.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480509
+}

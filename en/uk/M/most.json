@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: adv/det)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "moʊst"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "найбільш",
+      "samples": ["This is the most beautiful place I've seen. (Це найкрасивіше місце, яке я бачив)"]
+    },
+    {
+      "note": "",
+      "translation": "більшість",
+      "samples": ["Most people agreed with the decision. (Більшість людей погодилися з рішенням.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480477
+}

@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: pron)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "huːˈɛvər"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "хто б не",
+      "samples": ["Whoever he is, he's wise. (Хто б він не був, він мудрий)"]
+    },
+    {
+      "note": "",
+      "translation": "будь-хто",
+      "samples": ["Whoever comes first gets a prize. (Будь-хто, хто прийде першим, отримає приз.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480535
+}

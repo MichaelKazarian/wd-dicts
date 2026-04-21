@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n/adj)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈmɪnɪməm"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "мінімум",
+      "samples": ["The minimum temperature tonight will be five degrees. (Мінімальна температура сьогодні вночі буде п'ять градусів)"]
+    },
+    {
+      "note": "",
+      "translation": "мінімальний",
+      "samples": ["It requires minimum effort. (Це вимагає мінімальних зусиль.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480476
+}

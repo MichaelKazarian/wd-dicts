@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "seɪv"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "економити",
+      "samples": ["Save energy by turning off the lights. (Економте енергію, вимикаючи світло)"]
+    },
+    {
+      "note": "",
+      "translation": "рятувати",
+      "samples": ["The firefighters saved the family from the burning house. (Пожежники врятували сім'ю з палаючого будинку.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480506
+}

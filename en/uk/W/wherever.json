@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: adv)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "wɛrˈɛvər"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "де б не",
+      "samples": ["You can sit wherever you want. (Ти можеш сісти де хочеш)"]
+    },
+    {
+      "note": "",
+      "translation": "в будь-якому місці",
+      "samples": ["I'll follow you wherever you go. (Я піду за тобою, куди б ти не пішов.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480534
+}

@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: prep)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "θruːˈaʊt"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "протягом",
+      "samples": ["He was popular throughout his school years. (Він був популярний протягом своїх шкільних років)"]
+    },
+    {
+      "note": "",
+      "translation": "по всьому",
+      "samples": ["The issue was discussed throughout the meeting. (Проблема обговорювалася по всьому засіданню.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480525
+}

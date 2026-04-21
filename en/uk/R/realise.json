@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈrɪəlaɪz"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "усвідомлювати",
+      "samples": ["I realise I've made a mistake. (Я усвідомлюю, що зробив помилку)"]
+    },
+    {
+      "note": "",
+      "translation": "реалізовувати",
+      "samples": ["They're trying to realise their dreams. (Вони намагаються реалізувати свої мрії.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480500
+}

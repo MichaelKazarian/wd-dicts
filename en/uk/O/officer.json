@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈɒfɪsər"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "офіцер",
+      "samples": ["The police officer helped direct traffic. (Поліцейський офіцер допомагав регулювати рух)"]
+    },
+    {
+      "note": "",
+      "translation": "чиновник",
+      "samples": ["He's a high-ranking officer in the government. (Він високопоставлений чиновник в уряді.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480483
+}

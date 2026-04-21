@@ -1,0 +1,39 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n/v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "mætʃ"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "матч",
+      "samples": ["The match was exciting. (Матч був захоплюючим)"]
+    },
+    {
+      "note": "",
+      "translation": "збіг",
+      "samples": ["This tie matches your shirt. (Ця краватка підходить до твоєї сорочки.)"]
+    },
+    {
+      "note": "",
+      "translation": "підходити",
+      "samples": []
+    },
+    {
+      "note": "",
+      "translation": "відповідати",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480473
+}

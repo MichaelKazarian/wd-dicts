@@ -1,0 +1,39 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n/v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "mɑːk"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "відмітка",
+      "samples": ["He got a good mark. (Він отримав хорошу оцінку)"]
+    },
+    {
+      "note": "",
+      "translation": "позначка",
+      "samples": ["Mark the spot on the map. (Познач місце на карті.)"]
+    },
+    {
+      "note": "",
+      "translation": "оцінка",
+      "samples": []
+    },
+    {
+      "note": "",
+      "translation": "позначати",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480472
+}

@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈsiːnəri"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "пейзаж",
+      "samples": ["The scenery in the countryside is beautiful. (Пейзаж у сільській місцевості дуже красивий)"]
+    },
+    {
+      "note": "",
+      "translation": "декорації",
+      "samples": ["The play's scenery was impressive. (Декорації до вистави були вражаючими.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480507
+}

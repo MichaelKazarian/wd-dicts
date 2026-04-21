@@ -1,0 +1,39 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n/v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈmɑːstər"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "майстер",
+      "samples": ["He's a master chef. (Він майстер-кухар)"]
+    },
+    {
+      "note": "",
+      "translation": "господар",
+      "samples": ["She mastered the language quickly. (Вона швидко опанувала мову.)"]
+    },
+    {
+      "note": "",
+      "translation": "оволодіти",
+      "samples": []
+    },
+    {
+      "note": "",
+      "translation": "опанувати",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480473
+}

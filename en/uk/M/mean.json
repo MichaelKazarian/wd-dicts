@@ -1,0 +1,34 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v/adj)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "miːn"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "означати",
+      "samples": ["What does this word mean? (Що означає це слово)"]
+    },
+    {
+      "note": "",
+      "translation": "середній",
+      "samples": ["He's of mean height. (Він середнього зросту)"]
+    },
+    {
+      "note": "",
+      "translation": "жорстокий",
+      "samples": ["That was a mean thing to do. (Це було жорстоко.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480474
+}

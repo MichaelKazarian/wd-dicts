@@ -1,0 +1,39 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v/n)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "muːv"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "рухати",
+      "samples": ["Can you move this table? (Чи можете ви пересунути цей стіл)"]
+    },
+    {
+      "note": "",
+      "translation": "переміщати",
+      "samples": ["His next move was unexpected. (Його наступний крок був несподіваним.)"]
+    },
+    {
+      "note": "",
+      "translation": "пересувати",
+      "samples": []
+    },
+    {
+      "note": "",
+      "translation": "крок",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480478
+}

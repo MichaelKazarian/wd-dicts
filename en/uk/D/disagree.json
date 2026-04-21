@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˌdɪsəˈɡriː"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "не погоджуватися",
+      "samples": ["I disagree with your opinion. (Я не погоджуюся з твоєю думкою)"]
+    },
+    {
+      "note": "",
+      "translation": "сперечатися",
+      "samples": ["They often disagree on politics. (Вони часто сперечаються щодо політики.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480407
+}

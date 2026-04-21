@@ -1,0 +1,39 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: n/v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "ˈmætə"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "матерія",
+      "samples": ["Dark matter is a mystery. (Темна матерія - це загадка)"]
+    },
+    {
+      "note": "",
+      "translation": "справа",
+      "samples": ["It's a private matter. (Це приватна справа)"]
+    },
+    {
+      "note": "",
+      "translation": "мати значення",
+      "samples": ["Does it matter to you? (Це має для тебе значення?)"]
+    },
+    {
+      "note": "",
+      "translation": "важити",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480473
+}

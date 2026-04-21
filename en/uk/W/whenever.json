@@ -1,0 +1,34 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: adv)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "wɛnˈɛvər"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "коли б не",
+      "samples": ["Call me whenever you need help. (Дзвони мені, коли б тобі не знадобилася допомога)"]
+    },
+    {
+      "note": "",
+      "translation": "кожного разу",
+      "samples": ["She visits whenever she's in town. (Вона відвідує, коли вона в місті.)"]
+    },
+    {
+      "note": "",
+      "translation": "коли",
+      "samples": []
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480534
+}

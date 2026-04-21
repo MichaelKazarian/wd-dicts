@@ -1,0 +1,34 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: adj/n/v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "lɑːst"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "останній",
+      "samples": ["This is the last item on the list. (Це останній пункт у списку)"]
+    },
+    {
+      "note": "",
+      "translation": "тривати",
+      "samples": ["The meeting lasted for two hours. (Зустріч тривала дві години)"]
+    },
+    {
+      "note": "",
+      "translation": "останній раз",
+      "samples": ["I saw him last on Friday. (Я бачив його востаннє в п'ятницю.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480464
+}

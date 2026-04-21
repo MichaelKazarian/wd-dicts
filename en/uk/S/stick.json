@@ -1,0 +1,29 @@
+{
+  "LAST_SCORE": 0,
+  "WORD_NOTE": "(POS: v)",
+  "IS_PROBLEM": false,
+  "SAMPLE_LIST": [],
+  "PRONOUNCES": [{
+    "memo": "",
+    "ipa": "stɪk"
+  }],
+  "IS_LEARNED": false,
+  "IS_STARRED": false,
+  "TRANSLATIONS": [
+    {
+      "note": "",
+      "translation": "приклеювати",
+      "samples": ["Can you stick this poster on the wall? (Чи можеш приклеїти цей плакат на стіну)"]
+    },
+    {
+      "note": "",
+      "translation": "паличка",
+      "samples": ["Use this stick to stir the paint. (Використовуй цю паличку, щоб перемішати фарбу.)"]
+    }
+  ],
+  "AUDIO_SAMPLES": [],
+  "MEANING_SCORE": 0,
+  "IS_LEARNING": false,
+  "MEANING_CHECK_DATE": "",
+  "UUID": 1763044480518
+}
