@@ -1,0 +1,2 @@
+# wddicts
+WordDolphin dictionaries
